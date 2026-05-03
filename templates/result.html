@@ -1,0 +1,30 @@
+{% extends "base.html" %}
+{% block content %}
+
+<h2 class="text-center">Prediction Result</h2>
+
+<div class="totcontainer">
+  <div class="sub">
+    <h3>Uploaded Image</h3>
+    <div class="img-preview">
+      <img src="{{ data.image_path }}" alt="Uploaded Image" class="uploaded-img">
+    </div>
+    {% if data.pred %}
+      <h3 class="detected-tumor">Detected Tumor: <span style="color: red;">{{ data.pred }}</span></h3>
+    {% else %}
+      <h3 class="detected-tumor">Prediction Failed. Try Again.</h3>
+    {% endif %}
+  </div>
+
+  <div class="sub">
+    <h2><u>Prediction Probability</u></h2>
+    <h3>Glioma: <span>{{ data.glioma }}%</span></h3>
+    <h3>Meningioma: <span>{{ data.meningioma }}%</span></h3>
+    <h3>No Tumor: <span>{{ data.notumor }}%</span></h3>
+    <h3>Pituitary: <span>{{ data.pituitary }}%</span></h3>
+  </div>
+</div>
+
+<a href="/" class="btn-mine">Upload Another Image</a>
+
+{% endblock %}

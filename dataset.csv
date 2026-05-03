@@ -1,0 +1,5 @@
+Path,label
+C:\Users\kavan\OneDrive\Desktop\braintumor\dataset\Training\glioma_tumor,glioma_tumor
+C:\Users\kavan\OneDrive\Desktop\braintumor\dataset\Training\meningioma_tumor,meningioma_tumor
+C:\Users\kavan\OneDrive\Desktop\braintumor\dataset\Training\no_tumor,no_tumor
+C:\Users\kavan\OneDrive\Desktop\braintumor\dataset\Training\pituitary_tumor,pituitary_tumor
